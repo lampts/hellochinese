@@ -8,15 +8,16 @@
 
 1. [Project Overview](#project-overview)
 2. [Codebase Structure](#codebase-structure)
-3. [Architecture & Design Patterns](#architecture--design-patterns)
-4. [Development Workflows](#development-workflows)
-5. [Code Conventions](#code-conventions)
-6. [Key Components](#key-components)
-7. [State Management](#state-management)
-8. [UI/UX Guidelines](#uiux-guidelines)
-9. [Testing & Quality Assurance](#testing--quality-assurance)
-10. [Common Tasks](#common-tasks)
-11. [Troubleshooting](#troubleshooting)
+3. [Documentation Suite](#documentation-suite)
+4. [Architecture & Design Patterns](#architecture--design-patterns)
+5. [Development Workflows](#development-workflows)
+6. [Code Conventions](#code-conventions)
+7. [Key Components](#key-components)
+8. [State Management](#state-management)
+9. [UI/UX Guidelines](#uiux-guidelines)
+10. [Testing & Quality Assurance](#testing--quality-assurance)
+11. [Common Tasks](#common-tasks)
+12. [Troubleshooting](#troubleshooting)
 
 ---
 
@@ -56,10 +57,17 @@ HelloChinese is a **single-page web application** for learning Chinese (Mandarin
 ```
 /home/user/hellochinese/
 ├── chinese-learner-enhanced.html    [1,708 lines] Main application
+├── README.md                        [~550 lines]  Entry point & quick start
+├── DEVELOPER_GUIDE.md               [~635 lines]  Technical customization guide
+├── IMPLEMENTATION_GUIDE.md          [~395 lines]  Pedagogical rationale
+├── VISUAL_ROADMAP.md                [~455 lines]  Complete curriculum map
+├── CLAUDE.md                        [This file]   AI assistant guide
 ├── SCROLLBAR_FIX_SUMMARY.md         [~400 lines]  Recent improvements summary
 ├── SCROLLBAR_IMPROVEMENTS.md        [~460 lines]  Detailed scrollbar docs
 └── hello_chinese.jpg                [28KB]        Project screenshot/branding
 ```
+
+**Total Documentation**: ~3,100 lines across 7 markdown files
 
 ### File Organization
 
@@ -107,6 +115,245 @@ HelloChinese is a **single-page web application** for learning Chinese (Mandarin
 </body>
 </html>
 ```
+
+---
+
+## Documentation Suite
+
+The repository includes a comprehensive documentation ecosystem with 7 markdown files, each serving a distinct purpose. Understanding which file to reference is crucial for effective assistance.
+
+### Documentation Overview
+
+```
+Documentation Ecosystem
+├── README.md              [Hub] Universal entry point
+├── DEVELOPER_GUIDE.md     [Technical Manual] Code customization
+├── IMPLEMENTATION_GUIDE.md [Theory] Pedagogical rationale
+├── VISUAL_ROADMAP.md      [Atlas] Complete curriculum map
+├── CLAUDE.md              [AI Guide] This file
+├── SCROLLBAR_FIX_SUMMARY.md [Technical] Recent UI improvements
+└── SCROLLBAR_IMPROVEMENTS.md [Technical] Detailed scrollbar guide
+```
+
+### File Descriptions
+
+#### 1. README.md - Universal Entry Point
+
+**Purpose**: Navigation hub and quick-start guide for all users
+
+**Target Audience**: Learners, educators, and developers (universal)
+
+**Key Sections**:
+- Package inventory (what's included)
+- Role-based quick start (2-30 minutes)
+- Setup checklist
+- API key setup (optional)
+- Learning path overview (week-by-week)
+- Key features & limitations
+- Troubleshooting quick reference
+- Common use cases
+- FAQs
+
+**When to Reference**:
+- User needs quick setup instructions
+- User asks "what's included?"
+- User needs troubleshooting for common issues
+- User wants to understand the learning path timeline
+
+#### 2. DEVELOPER_GUIDE.md - Technical Manual
+
+**Purpose**: Code-level implementation guide for customization and deployment
+
+**Target Audience**: Developers and technical educators
+
+**Key Sections**:
+- 5-minute setup (rapid deployment)
+- Customization examples (add lessons, change colors, new question types)
+- Architecture overview (state management, data flow)
+- Key functions reference (API documentation)
+- Performance optimizations (caching, lazy loading)
+- Testing checklist (QA procedures)
+- Deployment options (Netlify, Vercel, GitHub Pages)
+- Extension ideas (spaced repetition, gamification)
+
+**When to Reference**:
+- User wants to add/modify lessons
+- User needs to customize UI/styling
+- User asks about deployment options
+- User wants to extend functionality
+- User needs architecture/state management details
+- User asks about performance optimization
+
+#### 3. IMPLEMENTATION_GUIDE.md - Pedagogical Theory
+
+**Purpose**: Explains the learning science and design decisions behind the curriculum
+
+**Target Audience**: Educators, curriculum designers, advanced developers
+
+**Key Sections**:
+- Strategic design rationale (learning science principles)
+- Complete curriculum breakdown (unit-by-unit)
+- Pedagogical features (gamification, dual coding theory)
+- Success metrics (what to measure)
+- Roadmap for future development
+- Technical debt & known limitations (honest assessment)
+
+**When to Reference**:
+- User asks "why is it structured this way?"
+- User wants to understand learning science principles
+- User needs curriculum design rationale
+- User asks about HSK coverage
+- User wants to know limitations/future plans
+- Educator needs pedagogical justification
+
+#### 4. VISUAL_ROADMAP.md - Curriculum Atlas
+
+**Purpose**: Visual learning path showing complete curriculum at a glance
+
+**Target Audience**: Learners and educators
+
+**Key Sections**:
+- Complete 56-lesson visual tree (with vocabulary)
+- Learning path logic (4-phase progression)
+- Daily phrases you'll master (weekly examples)
+- Progress milestones (7, 14, 28, 56 lessons)
+- Cognitive load design (difficulty progression)
+- Spaced repetition schedule (14-day plan)
+- Success indicators (early/mid/mastery signals)
+- Integration with other learning resources
+- Essential sentence patterns (6 core structures)
+
+**When to Reference**:
+- User wants to see complete curriculum
+- User asks about lesson content
+- User needs study planning/scheduling
+- User wants to know what phrases they'll learn
+- User asks about difficulty progression
+- User needs milestone tracking
+
+#### 5. CLAUDE.md - AI Assistant Guide (This File)
+
+**Purpose**: Comprehensive guide for AI assistants working with the codebase
+
+**Target Audience**: AI assistants (like Claude)
+
+**Key Sections**:
+- Project overview and tech stack
+- Codebase structure and architecture
+- Development workflows and conventions
+- Code conventions and patterns
+- Key components deep-dive
+- State management details
+- UI/UX guidelines
+- Testing & QA procedures
+- Common tasks (how-to guides)
+- Troubleshooting
+
+**When to Reference**:
+- You need to understand codebase architecture
+- You're modifying code and need conventions
+- You need to explain how components work
+- You're debugging issues
+- You need development workflow guidance
+
+#### 6. SCROLLBAR_FIX_SUMMARY.md - Recent UI Improvements
+
+**Purpose**: Summary of recent scrollbar polish enhancements
+
+**Key Sections**:
+- Quick summary (5 improvements)
+- Visual comparison (before/after)
+- Technical improvements (CSS additions)
+- Browser compatibility matrix
+- User experience impact
+- Testing checklist
+
+**When to Reference**:
+- User asks about scrollbar styling
+- User wants to know recent changes
+- User needs scrollbar customization examples
+
+#### 7. SCROLLBAR_IMPROVEMENTS.md - Detailed Scrollbar Guide
+
+**Purpose**: Detailed technical guide for scrollbar implementation
+
+**Key Sections**:
+- Complete CSS breakdown
+- Cross-browser support details
+- Performance impact (zero cost)
+- Code changes summary
+- Customization examples
+- Known limitations
+
+**When to Reference**:
+- User needs detailed scrollbar implementation
+- User wants to modify scrollbar appearance
+- User asks about browser compatibility for scrollbars
+
+### Quick Reference by User Role
+
+#### For Learners
+1. **Getting Started** → README.md (Quick Start → For Learners)
+2. **Study Planning** → VISUAL_ROADMAP.md (Spaced Repetition Schedule)
+3. **What Will I Learn?** → VISUAL_ROADMAP.md (Daily Phrases section)
+4. **Troubleshooting** → README.md (Troubleshooting Quick Reference)
+
+#### For Educators
+1. **Getting Started** → README.md (Quick Start → For Educators)
+2. **Complete Curriculum** → VISUAL_ROADMAP.md (At a Glance section)
+3. **Pedagogical Rationale** → IMPLEMENTATION_GUIDE.md (Strategic Design)
+4. **Success Metrics** → IMPLEMENTATION_GUIDE.md (Success Metrics)
+5. **Lesson Content** → VISUAL_ROADMAP.md (unit breakdowns)
+
+#### For Developers
+1. **Getting Started** → DEVELOPER_GUIDE.md (5-Minute Setup)
+2. **Architecture** → DEVELOPER_GUIDE.md (Architecture Overview) + CLAUDE.md
+3. **Adding Lessons** → DEVELOPER_GUIDE.md (Customization Examples)
+4. **Deployment** → DEVELOPER_GUIDE.md (Deployment Options)
+5. **Code Conventions** → CLAUDE.md (Code Conventions section)
+6. **Understanding Why** → IMPLEMENTATION_GUIDE.md (Design Rationale)
+
+#### For AI Assistants
+1. **First Time in Repo** → CLAUDE.md (Project Overview)
+2. **Modifying Code** → CLAUDE.md (Code Conventions, Common Tasks)
+3. **Understanding Curriculum** → VISUAL_ROADMAP.md + IMPLEMENTATION_GUIDE.md
+4. **Helping Users** → Route to appropriate doc based on role above
+5. **Recent Changes** → SCROLLBAR_FIX_SUMMARY.md
+
+### Documentation Philosophy
+
+This documentation follows these principles:
+
+1. **Signal Density**: Each file serves a distinct purpose with minimal redundancy
+2. **Layered Depth**: Quick summaries → detailed explanations
+3. **Role-Based Navigation**: Different entry points for different audiences
+4. **Cross-Referencing**: Files reference each other appropriately
+5. **Comprehensive Coverage**: ~3,100 lines covering all aspects
+
+### AI Assistant Guidelines for Using Documentation
+
+**When a user asks a question, follow this decision tree**:
+
+```
+User Question
+├─ "How do I get started?" → README.md (appropriate role section)
+├─ "How do I modify [feature]?" → DEVELOPER_GUIDE.md (Customization)
+├─ "What lessons are included?" → VISUAL_ROADMAP.md (At a Glance)
+├─ "Why is it designed this way?" → IMPLEMENTATION_GUIDE.md (Rationale)
+├─ "How do I add a lesson?" → DEVELOPER_GUIDE.md + CLAUDE.md
+├─ "What will I learn?" → VISUAL_ROADMAP.md (Daily Phrases)
+├─ "How long will it take?" → README.md (Learning Path) + VISUAL_ROADMAP.md
+├─ "How do scrollbars work?" → SCROLLBAR_FIX_SUMMARY.md
+└─ "What are the code conventions?" → CLAUDE.md (Code Conventions)
+```
+
+**Key Statistics to Remember** (appears in all docs):
+- **56 lessons** across 8 thematic units
+- **168 quiz questions** (3 per lesson)
+- **~300 vocabulary items** (complete HSK 1-2)
+- **3-4 weeks** to complete at 2-3 lessons/day
+- **Single-file architecture** (zero dependencies)
+- **Production-ready** with premium UI polish
 
 ---
 
@@ -1265,9 +1512,30 @@ img {
 
 ## Additional Resources
 
+### Documentation Suite
+
+For comprehensive information, refer to the complete documentation ecosystem:
+
+**Quick Start & Overview**:
+- `README.md` - Universal entry point with role-based quick starts
+- `VISUAL_ROADMAP.md` - Complete 56-lesson curriculum map with vocabulary
+
+**Technical Documentation**:
+- `DEVELOPER_GUIDE.md` - Code customization and deployment guide
+- `IMPLEMENTATION_GUIDE.md` - Pedagogical rationale and learning science
+- `CLAUDE.md` - This file (AI assistant comprehensive guide)
+
+**Recent Improvements**:
+- `SCROLLBAR_FIX_SUMMARY.md` - Scrollbar enhancement summary
+- `SCROLLBAR_IMPROVEMENTS.md` - Detailed scrollbar implementation guide
+
+**Total Documentation**: ~3,100 lines covering all aspects of the application
+
 ### Curriculum Structure Reference
 
 **8 Units, 7 Lessons Each = 56 Total Lessons**
+
+For detailed lesson-by-lesson breakdown with vocabulary, see `VISUAL_ROADMAP.md`.
 
 ```
 Unit 1: Greetings & Basics (Blue)
@@ -1310,16 +1578,19 @@ Unit 8: Integration & Review (Various)
 
 ## Version History
 
-**Current Version**: 1.2
+**Current Version**: 1.3
 
-**Recent Changes**:
-- ✅ Custom scrollbar styling (8px → 6px → 4px hierarchy)
-- ✅ Smooth scrolling animations
-- ✅ iOS momentum scrolling support
-- ✅ Cross-browser scrollbar consistency
-- ✅ Premium UI polish matching top language apps
+**Recent Changes** (v1.3):
+- ✅ Added comprehensive documentation suite (4 new markdown files)
+- ✅ README.md: Universal entry point and quick start guide
+- ✅ DEVELOPER_GUIDE.md: Technical customization and deployment guide
+- ✅ IMPLEMENTATION_GUIDE.md: Pedagogical rationale and learning science
+- ✅ VISUAL_ROADMAP.md: Complete curriculum map with 56 lessons
+- ✅ Updated CLAUDE.md with documentation ecosystem overview
+- ✅ ~3,100 lines of comprehensive documentation
 
 **Previous Versions**:
+- 1.2: Custom scrollbar styling, smooth scrolling, iOS momentum scrolling
 - 1.1: Core quiz functionality
 - 1.0: Initial roadmap and lesson structure
 
@@ -1331,10 +1602,16 @@ Unit 8: Integration & Review (Various)
 
 **Development Branch Naming**: `claude/feature-name-session-id`
 
-**Documentation Files**:
-- This file (`CLAUDE.md`): AI assistant guide
+**Documentation Files** (7 total, ~3,100 lines):
+- `README.md`: Universal entry point and quick start guide
+- `DEVELOPER_GUIDE.md`: Technical customization and deployment
+- `IMPLEMENTATION_GUIDE.md`: Pedagogical rationale and learning science
+- `VISUAL_ROADMAP.md`: Complete 56-lesson curriculum map
+- `CLAUDE.md`: This file (AI assistant comprehensive guide)
 - `SCROLLBAR_FIX_SUMMARY.md`: Recent scrollbar improvements summary
 - `SCROLLBAR_IMPROVEMENTS.md`: Detailed scrollbar enhancement guide
+
+See the [Documentation Suite](#documentation-suite) section for detailed descriptions and usage guidelines.
 
 ---
 
@@ -1347,24 +1624,39 @@ Unit 8: Integration & Review (Various)
 
 ```
 FILE STRUCTURE
-├── chinese-learner-enhanced.html  [1,708 lines]
+├── chinese-learner-enhanced.html  [1,708 lines] - Main application
 │   ├── Lines 7-676:    CSS (styling)
 │   ├── Lines 677-1000: HTML (structure)
 │   └── Lines 1001-1708: JavaScript (logic)
+└── Documentation (7 files, ~3,100 lines)
+    ├── README.md              [Hub] Quick start
+    ├── DEVELOPER_GUIDE.md     [Tech] Customization
+    ├── IMPLEMENTATION_GUIDE.md [Theory] Pedagogy
+    ├── VISUAL_ROADMAP.md      [Atlas] Curriculum
+    ├── CLAUDE.md              [AI] This file
+    └── SCROLLBAR_*.md         [Tech] UI polish
 
 KEY CONCEPTS
-├── Architecture: Single-file SPA, state-driven
+├── Architecture: Single-file SPA, state-driven, zero dependencies
 ├── Navigation: Roadmap → Quiz → Complete → Roadmap
 ├── State: Global `state` object, localStorage persistence
-└── UI: Mobile-first, dark theme, custom scrollbars
+├── UI: Mobile-first, dark theme, custom scrollbars
+└── Content: 56 lessons, 168 questions, ~300 vocab (HSK 1-2)
 
-COMMON LOCATIONS
+COMMON LOCATIONS (in chinese-learner-enhanced.html)
 ├── Curriculum Data:    ~line 1030
 ├── Roadmap Structure:  ~line 1400
 ├── State Management:   ~line 1010
 ├── Event Handlers:     ~line 1500
 ├── Render Functions:   ~line 1200
 └── Persistence:        ~line 1280
+
+DOCUMENTATION QUICK REFERENCE
+├── Setup help        → README.md
+├── Add/modify code   → DEVELOPER_GUIDE.md + CLAUDE.md
+├── See curriculum    → VISUAL_ROADMAP.md
+├── Understand why    → IMPLEMENTATION_GUIDE.md
+└── Recent changes    → SCROLLBAR_*.md
 
 DEVELOPMENT
 ├── No build step:      Just edit and refresh
@@ -1376,7 +1668,8 @@ TROUBLESHOOTING
 ├── Progress not saving → Check localStorage
 ├── Audio not working  → Check Web Speech API
 ├── Images not loading → Check API key
-└── Layout breaking    → Check mobile viewport
+├── Layout breaking    → Check mobile viewport
+└── Need documentation → See Documentation Suite section
 ```
 
 ---
